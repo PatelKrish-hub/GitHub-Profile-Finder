@@ -101,6 +101,7 @@ body {
 
 .status {
   display: grid;
+  margin-left: 30px;
   grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
 }
 
